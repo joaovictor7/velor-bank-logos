@@ -8,6 +8,6 @@ As imagens são **cópias ajustadas** dos arquivos PNG do pacote npm
 
 - a margem em volta do desenho foi recortada;
 - o tamanho e a posição foram padronizados num quadrado de 256×256;
-- o fundo foi padronizado: branco ou a cor de borda do próprio logo.
+- o fundo foi padronizado: azul claro (`#E7EBF1`) ou a cor de borda do próprio logo.
 
 As cores dos logos foram mantidas. O arquivo `LICENSE` é o do pacote de origem.
